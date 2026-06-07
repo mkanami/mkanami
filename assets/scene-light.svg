@@ -228,7 +228,7 @@ quiet code · clean interfaces · Miku mood
 </text>
 </g>
 <path d="M104 208H584" stroke-width="1" class="fine-line anim-fade" style="--delay: 0.25s" fill="none"/>
-<g opacity="0.7" stroke-opacity="0.34" filter="url(#fxSoftShadow)" transform="translate(104 236)" class="profile-panel fx-shadow">
+<g opacity="0.7" stroke-opacity="0.34" transform="translate(104 236)" class="profile-panel">
 <rect x="0" y="0" width="480" height="192" rx="12" fill="#FFFFFF" fill-opacity="0.7" stroke="#537586" stroke-opacity="0.34"/>
 <text x="240" y="52" text-anchor="middle" class="typing-line active-line typed" style="--type-delay: 0.55s; --type-duration: 0.95s; --chars: 27;">
 $ init profile --theme=miku
