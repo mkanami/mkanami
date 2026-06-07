@@ -1,0 +1,131 @@
+<bf-scene
+  width="1200"
+  height="640"
+  radius="12"
+  title="mkanami profile scene"
+  description="minimal GitHub profile inspired by Miku Nakano"
+  alt="minimal Miku inspired GitHub profile banner"
+  background-dark="../assets/miku-background-dark.svg"
+  background-light="../assets/miku-background-light.svg"
+  background-width="1200"
+  background-height="640"
+  background-x="0"
+  background-y="0">
+  <style>
+    :theme(dark) {
+      --accent: #87AFC0;
+      --accent-2: #E7D8CB;
+      --background: #0F1319;
+      --border: #87AFC0;
+      --border-opacity: 0.34;
+      --chip-fill: #151B22;
+      --chip-text: #FFFFFF;
+      --fade-bottom: #0F1319;
+      --fade-bottom-opacity: 0.42;
+      --fade-mid: #0F1319;
+      --fade-mid-opacity: 0.1;
+      --fade-top: #0F1319;
+      --fade-top-opacity: 0.03;
+      --muted: #C8D2D8;
+      --panel: #111820;
+      --panel-text: #EFF4F6;
+      --text: #FAFBFC;
+    }
+
+    :theme(light) {
+      --accent: #537586;
+      --accent-2: #B88674;
+      --background: #F1ECE8;
+      --border: #7B98A6;
+      --border-opacity: 0.5;
+      --chip-fill: #FFFFFF;
+      --chip-text: #1D2730;
+      --fade-bottom: #F1ECE8;
+      --fade-bottom-opacity: 0.18;
+      --fade-mid: #F1ECE8;
+      --fade-mid-opacity: 0.06;
+      --fade-top: #F1ECE8;
+      --fade-top-opacity: 0.02;
+      --muted: #475763;
+      --panel: #FFFFFF;
+      --panel-text: #1B2630;
+      --text: #101820;
+    }
+
+    .scene-bg {
+      opacity: 0.98;
+    }
+
+    .title {
+      font-size: 66px;
+    }
+
+    .subtitle {
+      font-size: 21px;
+    }
+
+    .tagline {
+      font-size: 19px;
+      font-weight: 600;
+    }
+
+    .code-line {
+      font: 500 22px "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+      fill: #EFF4F6;
+      letter-spacing: 0;
+    }
+
+    .code-accent {
+      fill: #87AFC0;
+    }
+
+    .profile-panel rect:first-child {
+      stroke-width: 1;
+    }
+
+    .fine-line {
+      stroke: #87AFC0;
+      stroke-opacity: 0.46;
+    }
+  </style>
+
+  <bf-group animate="fade" delay="0.1">
+    <bf-text x="342" y="128" class="title" anchor="middle">mkanami</bf-text>
+    <bf-text x="342" y="170" class="subtitle" anchor="middle">quiet code · clean interfaces · Miku mood</bf-text>
+  </bf-group>
+
+  <bf-path d="M104 208H584" class="fine-line" stroke-width="1" fill="none" animate="fade" delay="0.25"></bf-path>
+
+  <bf-terminal
+    x="104"
+    y="236"
+    width="480"
+    radius="12"
+    opacity="0.7"
+    stroke-opacity="0.34"
+    line-height="32"
+    start-y="52"
+    effect="shadow"
+    class="profile-panel">
+    <bf-line>init profile --theme=miku</bf-line>
+    <bf-line>ship calm, useful software</bf-line>
+    <bf-line>stack: js / ts / python</bf-line>
+    <bf-line>github: mkanami</bf-line>
+  </bf-terminal>
+
+  <bf-row center-x="340" y="474" gap="16">
+    <bf-pill label="Focus" value="frontend" accent="#87AFC0" width="184" radius="7" animate="fade" delay="1.15"></bf-pill>
+    <bf-pill label="Style" value="minimal" accent="#E7D8CB" width="178" radius="7" animate="fade" delay="1.25"></bf-pill>
+  </bf-row>
+
+  <bf-text x="104" y="560" class="tagline" anchor="start" animate="fade" delay="1.35">
+    inspired by Miku Nakano, tuned for a clean GitHub profile
+  </bf-text>
+
+  <bf-row x="104" y="584" gap="12" animate="fade" delay="1.45">
+    <bf-chip label="TypeScript" radius="6"></bf-chip>
+    <bf-chip label="Python" radius="6"></bf-chip>
+    <bf-chip label="UI" radius="6" width="72"></bf-chip>
+    <bf-chip label="GitHub" radius="6"></bf-chip>
+  </bf-row>
+</bf-scene>
